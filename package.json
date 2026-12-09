@@ -1,0 +1,11 @@
+{
+  "name": "srazu",
+  "version": "1.0.0",
+  "description": "Сразу — статический сайт прослушивания музыки одним нажатием",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run.js"
+  }
+}
